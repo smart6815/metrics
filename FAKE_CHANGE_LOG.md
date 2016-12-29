@@ -8,3 +8,4 @@
 2016-12-26 12:54:56 +0000 - fix issue
 2016-12-27 20:58:11 +0000 - refactor module
 2016-12-28 13:13:30 +0000 - refactor module
+2016-12-29 11:36:38 +0000 - improve function
